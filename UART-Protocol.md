@@ -44,7 +44,7 @@ Data[3]	| Other error reason | Other error reason code, can be arbitrary
 
 It's possible to update the firmware in Device Firmware Update (DFU) scenarios by uploading a new binary through the serial connection. The firmware has to first have been downloaded by the main microcontroller on the hardware. The firmware updating protocol is specific to the module where the HMKit Core runs.
 
-## Nordic Semiconductor nRF series
+### Nordic Semiconductor nRF series
 
 The process of uploading new firmware follows the DFU protocol from Nordic Semiconductors as specified on their DFU Transport page. Once the the following Initiate Firmware Update message has been received, the HMKit Core either returns an error or an ack if DFU mode has been activated. On a successful case, all following communication has to follow the protocol as specified by Nordic Semiconductor.
 
