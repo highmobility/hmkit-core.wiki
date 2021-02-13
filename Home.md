@@ -8,7 +8,7 @@ Easiest way to get started with HMKit Core is to use system_test project in HMKi
 
 To see how HMKit Core is used in real environment you can review [HMKit Android](https://github.com/highmobility/hmkit-android) or [HMKit OEM](https://github.com/highmobility/hmkit-oem) project.
 
-When you want to build your own project based on HMKit Core then follow instructions in [Architecture](https://github.com/highmobility/hmkit-core/wiki/Architecture) document.
+When you want to build your own project based on HMKit Core then clone [HMKit Core template](https://github.com/highmobility/hmkit-core-template) project and follow instructions in [Architecture](https://github.com/highmobility/hmkit-core/wiki/Architecture) document.
 
 
 
