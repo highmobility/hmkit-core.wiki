@@ -1,6 +1,6 @@
 HMKit Core is a pure C library what follows C99 standard and contains the HMKit protocol and flow implementations. Every connection point is handled by an abstraction layer or with a callback function
 
-Every HMKit Core internal action is triggered using external events or api function. External events mostly are BLE, Ethernet or some other communication channel event what is forwarded to HMKit Core. 
+Every HMKit Core internal action is triggered using external events or api function. External events mostly are BLE, Ethernet or some other communication channel event what is forwarded to HMKit Core. BLE specific information is described in [BLE communication](https://github.com/highmobility/hmkit-core/wiki/BLE-communication) page.
 
 HMKit Core is controlled usin [hmkit_core.h](https://github.com/highmobility/hmkit-core/blob/master/hmkit_core.h). To start core then hmkit_core_init(void) must be called and to keep HMKit Core alive then hmkit_core_clock(void) function must be called at least after every 500 ms. This helps HMKit Core to recover when some internal flow don't finish. This can happen when some communication events will not come in.
 
