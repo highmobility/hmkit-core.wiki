@@ -4,6 +4,8 @@ Every HMKit Core internal action is triggered using external events or api funct
 
 HMKit Core is controlled usin [hmkit_core.h](https://github.com/highmobility/hmkit-core/blob/master/hmkit_core.h). To start core then hmkit_core_init(void) must be called and to keep HMKit Core alive then hmkit_core_clock(void) function must be called at least after every 500 ms. This helps HMKit Core to recover when some internal flow don't finish. This can happen when some communication events will not come in.
 
+TODO Add internal flow drawing
+
 Functions are described more detailed in header file.
 
 HMKit Core has four abstraction layers what needs to be implemented.
