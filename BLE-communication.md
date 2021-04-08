@@ -17,4 +17,4 @@ To identify nearby devices the advertisement package is used. Advertisement pack
 | advertisment data service UUID | issuer ( 4 bytes ) + appID ( 12 bytes ) |
 | advertisment data local name | format: "%04X%04X", major, minor |
 
-![](https://github.com/highmobility/hmkit-core/wiki/images/sensing data flow.png)
+![](https://github.com/highmobility/hmkit-core/wiki/images/sensingdataflow.png)
